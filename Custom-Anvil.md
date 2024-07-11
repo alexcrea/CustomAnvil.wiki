@@ -1,4 +1,4 @@
-Welcome to the CustomAnvil wiki!
+Welcome to the Custom Anvil wiki !
 
 Plugin installation: \
 Just drop the [plugin jar](https://github.com/alexcrea/CustomAnvil/releases/latest) to `/plugin` on a spigot or fork of spigot, restart, and it should work.
@@ -18,7 +18,7 @@ You can also register Custom anvil recipe if you like to.
 
 ***
 
-Currently there no clean way to add Custom Anvil as a dependency for your plugin.
+Currently, there is no clean way to add Custom Anvil as a dependency for your plugin.
 
 ***
 
