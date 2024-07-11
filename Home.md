@@ -18,4 +18,8 @@ You can also register Custom anvil recipe if you like to.
 
 ***
 
+Currently there no clean way to add Custom Anvil as a dependency for your plugin.
+
+***
+
 Right now, documentation is incomplete and more page will be provided later.
