@@ -1,7 +1,7 @@
 Welcome to the CustomAnvil wiki!
 
 Plugin installation: \
-Just drop the plugin jar to `/plugin` on a spigot or fork of spigot server, restart, and it should work.
+Just drop the [plugin jar](https://github.com/alexcrea/CustomAnvil/releases/latest) to `/plugin` on a spigot or fork of spigot server, restart, and it should work.
 
 ***
 
