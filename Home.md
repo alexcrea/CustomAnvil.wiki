@@ -14,6 +14,10 @@ Here are the general step to make your plugin compatible with Custom Anvil:
 * On event trigger, register enchantments and config if needed.
 * (Optional) Also register bulk operation for optimization if possible.
 
+***
+
 You can also register Custom anvil recipe if you like to.
+
+***
 
 Right now, documentation is incomplete and more page will be provided later.
