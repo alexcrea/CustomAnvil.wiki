@@ -1,11 +1,7 @@
-Welcome to the Custom Anvil wiki !
-
-Plugin installation: \
+## Plugin installation
 Just drop the [plugin jar](https://github.com/alexcrea/CustomAnvil/releases/latest) to `/plugin` on a spigot or fork of spigot, restart, and it should work.
 
-***
-
-Custom enchantment developers: \
+## Custom enchantment plugin developers: 
 If you like to make your custom enchantment plugin compatible with Custom Anvil, the rest of the documentation will help you with that.
 
 Here are the general step to make your plugin compatible with Custom Anvil:
@@ -16,10 +12,11 @@ Here are the general step to make your plugin compatible with Custom Anvil:
 
 You can also register Custom anvil recipe if you like to.
 
-***
+## Add custom anvil as dependency.
 
-Currently, there is no clean way to add Custom Anvil as a dependency for your plugin.
+Currently, there is no clean way to add Custom Anvil as a dependency for your plugin. \
+Working on that.
 
-***
+## Complementary information
 
 Right now, documentation is incomplete and more page will be provided later.
