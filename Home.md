@@ -27,6 +27,9 @@ Make sure `mavenCentral()` is present in your gradle repositories
 </dependency>
 ```
 
+***
+
+
 ### Gradle dependency (Groovy)
 ```groovy
 dependencies {
@@ -37,6 +40,8 @@ for easy copy paste:
 ```groovy
 implementation 'xyz.alexcrea:CustomAnvil:1.5.2'
 ```
+
+***
 
 ### Gradle dependency (Kotlin)
 ```kotlin
