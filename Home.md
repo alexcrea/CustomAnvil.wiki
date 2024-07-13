@@ -33,12 +33,20 @@ dependencies {
     implementation 'xyz.alexcrea:CustomAnvil:1.5.2'
 }
 ```
+for easy copy paste:
+```groovy
+implementation 'xyz.alexcrea:CustomAnvil:1.5.2'
+```
 
 ### Gradle dependency (Kotlin)
-```groovy
+```kotlin
 dependencies {
     implementation("xyz.alexcrea:CustomAnvil:1.5.2")
 }
+```
+for easy copy paste:
+```kotlin
+implementation("xyz.alexcrea:CustomAnvil:1.5.2")
 ```
 
 ## Complementary information
