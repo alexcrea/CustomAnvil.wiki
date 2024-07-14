@@ -3,8 +3,8 @@ Custom Anvil represent vanilla enchantment restriction by 1 concept called here 
 
 ## General structure of a conflict group
 Conflict groups contain:
-* A list of enchantment (will be called "conflict enchantments". Alternatively called "enchantments" in the config file). \
-* A list of material group that will not be affected by the conflict (will be called "conflict material groups". Alternatively called "notAffectedGroups" in the config file). \
+* A list of enchantment (will be called "conflict enchantments". Alternatively called "enchantments" in the config file).
+* A list of material group that will not be affected by the conflict (will be called "conflict material groups". Alternatively called "notAffectedGroups" in the config file).
 * The number of enchantments in the previously mentioned enchantment list an item need to contain before the conflict is considered active (will be called "maxBeforeConflict". Alternatively called "maxEnchantmentBeforeConflict" in the config file)
 
 
