@@ -1,7 +1,7 @@
 # Material Group
 
 A material group is a named collection of bukkit material that can accept other material group to be "added" to the group policy. \
-It is used in [enchantment conflict](https://github.com/alexcrea/CustomAnvil/wiki/Conflicts-Group)
+It is used in [enchantment conflict](https://github.com/alexcrea/CustomAnvil/wiki/Conflict-Group)
 
 
 ***
