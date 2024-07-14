@@ -8,7 +8,7 @@ It is used in enchantment conflict (config wip)
 
 ## Actual implementation of material group
 
-The 2 implementation of material groups are IncludeGroup and ExcludeGroup. \
+The 2 implementation of material groups are IncludeGroup and ExcludeGroup.
 It is recommended to use only IncludeGroup as it can be edited by admin at runtime via the gui.
 
 * IncludeGroup policy is to include given materials and groups. It starts with an empty group. \
