@@ -21,7 +21,7 @@ Adding a group to another group is not impacted by the type of group. For exampl
 ***
 
 ## Creating and Registering a Material Group
-Here is an example of you could create a material group
+Here is an example of you could create some material group
 ```java
     @EventHandler
     public void onConfigReady(){
