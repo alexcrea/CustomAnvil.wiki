@@ -48,7 +48,7 @@ public void onConfigReady(CAConfigReadyEvent event){
     MaterialGroupApi.addMaterialGroup(skeletonGroup);
     MaterialGroupApi.addMaterialGroup(undeadGroup);
 
-    // Create conflict (see appropriate doc) (wiki wip)
+    // Create conflict (see appropriate doc)
     // ...
 
 }
