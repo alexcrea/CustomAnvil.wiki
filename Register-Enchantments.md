@@ -49,7 +49,7 @@ It should look something like this example:
 ```java
 @EventHandler
 public void onEnchantmentRegistry(CAEnchantRegistryReadyEvent event){
-    // you could also get a list of your enchantment object and create CAEnchant object from your object.
+    // you could also get a list of your enchantment object and create CAEnchant object from your object here instead.
     List<CAEnchantment> enchantments = getEnchantmentList();
     for (CAEnchantment enchantment : enchantments) {
         EnchantmentApi.registerEnchantment(enchantment);
