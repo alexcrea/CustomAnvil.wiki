@@ -42,7 +42,8 @@ public void onConfigReady(CAConfigReadyEvent event){
     conflictExample.setMaxBeforeConflict(2);
 
     // Register group
-    ConflictAPI.addConflict(conflictExample);
+    conflictExample.registerIfAbsent(); 
+    //or you can use ConflictAPI.addConflict(conflictExample);
 
 }
 ```
