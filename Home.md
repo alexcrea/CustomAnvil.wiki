@@ -59,3 +59,6 @@ implementation("xyz.alexcrea:CustomAnvil:1.5.2")
 ## Complementary information
 
 Right now, documentation is incomplete and more page will be provided later.
+
+## Did not understand something ? Encountered an issue ? Want to suggest an improvement for the API ? 
+Join [the discord](https://discord.gg/UDcy6c8v) server for quick support.
