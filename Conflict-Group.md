@@ -104,3 +104,5 @@ Please note that server admin should/will be able to add conflict group via cust
  
 ## Additional Notes:
 You can also get by name and remove conflict using the ConflictAPI facade.
+
+## Did not understand something ? Encountered an issue ? Want to suggest an improvement for the API ? Join [the discord](https://discord.gg/UDcy6c8v) server for quick support.
