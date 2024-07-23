@@ -60,5 +60,7 @@ implementation("xyz.alexcrea:CustomAnvil:1.5.2")
 
 Right now, documentation is incomplete and more page will be provided later.
 
+The API is also incomplete and is missing unit repair.
+
 ## Did not understand something ? Encountered an issue ? Want to suggest an improvement for the API ? 
 Join [the discord](https://discord.gg/UDcy6c8v) server for quick support.
