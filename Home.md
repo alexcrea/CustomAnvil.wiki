@@ -64,4 +64,4 @@ The API is also incomplete and is missing unit repair. \
 Current version may recreate object if deleted by user (fixed on next version).
 
 ## Did not understand something ? Encountered an issue ? Want to suggest an improvement for the API ? 
-Join [the discord](https://discord.com/invite/UDcy6c8v) server for quick support.
+Join [the discord](https://discord.gg/KHUNsUfRYJ) server for quick support.
