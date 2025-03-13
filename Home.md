@@ -35,7 +35,7 @@ Make sure `mavenCentral()` is present in your Gradle repositories
 ### Gradle dependency (Groovy)
 ```groovy
 dependencies {
-    compileOnly'xyz.alexcrea:CustomAnvil:1.9.0'
+    compileOnly 'xyz.alexcrea:CustomAnvil:1.9.0'
 }
 ```
 for easy copy paste:
