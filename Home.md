@@ -25,7 +25,7 @@ Make sure `mavenCentral()` is present in your Gradle repositories
 <dependency>
     <groupId>xyz.alexcrea</groupId>
     <artifactId>CustomAnvil</artifactId>
-    <version>1.13.1</version>
+    <version>1.13.1-2</version>
 </dependency>
 ```
 
@@ -35,12 +35,12 @@ Make sure `mavenCentral()` is present in your Gradle repositories
 ### Gradle dependency (Groovy)
 ```groovy
 dependencies {
-    compileOnly 'xyz.alexcrea:CustomAnvil:1.13.1'
+    compileOnly 'xyz.alexcrea:CustomAnvil:1.13.1-2'
 }
 ```
 for easy copy paste:
 ```groovy
-compileOnly 'xyz.alexcrea:CustomAnvil:1.13.1'
+compileOnly 'xyz.alexcrea:CustomAnvil:1.13.1-2'
 ```
 
 ***
@@ -48,12 +48,12 @@ compileOnly 'xyz.alexcrea:CustomAnvil:1.13.1'
 ### Gradle dependency (Kotlin)
 ```kotlin
 dependencies {
-    compileOnly("xyz.alexcrea:CustomAnvil:1.13.1")
+    compileOnly("xyz.alexcrea:CustomAnvil:1.13.1-2")
 }
 ```
 for easy copy paste:
 ```kotlin
-compileOnly("xyz.alexcrea:CustomAnvil:1.13.1")
+compileOnly("xyz.alexcrea:CustomAnvil:1.13.1-2")
 ```
 
 ## Complementary information
